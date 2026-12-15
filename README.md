@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-- 🎓 First-year Computer Science student
+- 🎓 Second-year Computer Science student
 - 💻 Interested in Backend Development and AI
 - 🌱 Currently learning Python, Django and SQL
 - 🔭 Working on AI-powered applications
@@ -20,7 +20,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,java,html,css,js,bootstrap,mysql,postgres,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,django,java,html,css,js,bootstrap,mysql,git,github,vscode" />
 </p>
 
 ### 📊 GitHub Statistics
